@@ -1,0 +1,41 @@
+/* Стилізація самого блоку (картки) */
+
+body{
+
+background-color: #333333;
+
+}
+.v {
+    width: 300px;
+    background-color: #ffffff; 
+    border: 3px solid #747474;
+    padding: 20px;
+    margin: 50px auto; 
+    display: inline-block;
+    vertical-align: top;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1); 
+    position: relative; 
+}
+
+.v::before {
+    content: ""; 
+    display: block; 
+    width: 100px;
+    height: 30px;
+    background-color: rgba(0, 123, 255, 0.5); 
+    border-radius: 10px 10px 0 0;
+    margin-top: -50px; 
+    margin-left: 20px; 
+}
+
+.v h2 {
+    color: #808080;
+    text-shadow: 0 -1px 0 #ffffff, 0 1px 0 #333333;
+    margin-top: 10px;
+}
+
+.m{
+display: flex;
+justify-content: center;
+
+}
